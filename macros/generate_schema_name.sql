@@ -5,6 +5,7 @@
             {{ custom_database_name | trim | upper }}
         {%- else -%}
             {{ default_schema_name }}_{{ custom_database_name | trim | upper }}
+        {%- endif -%}
     {%- else -%}
             {{ default_schema_name }}
     {%- endif -%}

@@ -3,6 +3,6 @@
         {%- if custom_database_name is not none and target.name| trim | upper in ['PRD','PROD','QA'] -%}
                 {{ custom_database_name| trim | upper }}
         {%- else -%}
-                {{default_databse}}
+                {{ default_databse }}
         {%- endif -%}
 {%- endmacro %}
