@@ -4,7 +4,7 @@
             unique_key='txn_id',
             strategy='check',
             check_columns=['amount', 'status'],
-            invalidate_hard_deletes=True
+            invalidate_hard_deletes=false
 
                 ) 
     }}
