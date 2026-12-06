@@ -2,8 +2,8 @@
     {{    config(
             target_schema='SNAPSHOTS',
             unique_key='txn_id',
-            strategy='check',
-            check_cols=['amount', 'status'],
+            strategy='timestamp',
+            updated_at='updated_at',
             invalidate_hard_deletes=false
 
                 ) 
