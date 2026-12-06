@@ -20,6 +20,8 @@ models:
         data_tests :
           - unique
           - not_null
+      - name: account_sk
+        data_type : varchar
       - name : account_id
         data_type : varchar
         data_tests :
