@@ -5,7 +5,7 @@
         incremental_strategy='merge',
         on_schema_change='append_new_columns',
         transient=false,
-        pre_hook="{{ log_model_run('STARTED') }}"
+        pre_hook="{{ log_model_run('STARTED') }}",
         post_hook="{{ log_model_run('SUCCESS') }}"
 
         )
