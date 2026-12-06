@@ -2,7 +2,7 @@
     CREATE TABLE IF NOT EXISTS {{ target.database }}.{{ target.schema }}.DBT_AUDIT_LOG(
         model_name VARCHAR,
         satus VARCHAR,
-        logged_at TIMESTAM_NTZ
+        logged_at TIMESTAMP_NTZ
     );
 
     INSERT INTO {{ target.database }}.{{ target.schema }}.DBT_AUDIT_LOG(model_name,satus,logged_at)
