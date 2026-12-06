@@ -1,9 +1,9 @@
-{% snap snp_transactions%}
+{% snapshot snp_transactions %}
     {{    config(
             target_schema='SNAPSHOTS',
             unique_key='txn_id',
             strategy='check',
-            check_columns=['amount', 'status'],
+            check_cols=['amount', 'status'],
             invalidate_hard_deletes=false
 
                 ) 
@@ -16,4 +16,4 @@
         status,
         updated_at
         from {{ ref('stg_transactions')}}
-{% endsanpshot %}
+{% endsnapshot %}
