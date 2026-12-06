@@ -19,7 +19,7 @@ models:
         data_type : varchar
         data_tests :
           - unique
-          - notnull
+          - not_null
       - name : account_id
         data_type : varchar
         data_tests :
