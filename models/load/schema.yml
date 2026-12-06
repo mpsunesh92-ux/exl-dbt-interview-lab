@@ -53,7 +53,7 @@ models:
         data_tests:
           - no_future_dates
       - name: dbt_updated_at
-        data_type: timestamp_tz
+        data_type: TIMESTAMP_LTZ
          
       
           

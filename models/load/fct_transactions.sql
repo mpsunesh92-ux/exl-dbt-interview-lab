@@ -13,13 +13,14 @@
 
 SELECT
     txn_id,
+    account_id,
     {{ mask_pii('account_id') }} AS masked_account_id,
     amount,
     total_fees,
     net_amount,
     status,
     updated_at,
-    CURRENT_TIMESTAMP() AS dbt_updated_at
+    CURRENT_TIMESTAMP()::TIMESTAMP_LTZ AS dbt_updated_at
 FROM {{ ref('int_transactions_enriched') }}
 
 {% if is_incremental() and var('load_mode','DAILY')=='DAILY' %}
