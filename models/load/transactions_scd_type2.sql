@@ -4,7 +4,7 @@
 }}
 
 select 
-        dbt_scd_id AS transaction_sk
+        dbt_scd_id AS transaction_sk,
         txn_id,
         account_id,
         amount,
