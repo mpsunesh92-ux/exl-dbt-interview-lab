@@ -4,13 +4,16 @@
         unique_key='txn_id',
         incremental_strategy='merge',
         on_schema_change='append_new_columns',
-        transient=false
+        transient=false,
+        pre_hook="{{ log_model_run('STARTED') }}"
+        post_hook="{{ log_model_run('SUCCESS') }}"
+
         )
 }}
 
 SELECT
     txn_id,
-    account_id,
+    {{ mask_pii('account_id') }} AS masked_account_id,
     amount,
     total_fees,
     net_amount,
