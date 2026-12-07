@@ -1,3 +1,5 @@
+-- testing slim ci
+
 {{ config( materialized = 'incremental',
            unique_key='account_id',
            incremental_strategy='merge',
